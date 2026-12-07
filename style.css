@@ -762,3 +762,35 @@ body.studio-open{overflow:hidden}
 .soon-photos{columns:3;column-gap:12px;margin-bottom:30px}
 .soon-photos img{display:block;width:100%;height:auto;margin:0 0 12px;border-radius:14px;break-inside:avoid;background:var(--bg2);box-shadow:var(--shadow)}
 @media (max-width:640px){.soon-photos{columns:2;column-gap:10px;margin-bottom:24px}.soon-photos img{margin-bottom:10px}}
+
+
+/* ===== PROMO NATAL: besar hanya di beranda, bagian promo di tengah halaman dibuat ringkas ===== */
+.promo{padding:56px 6% 50px;margin-top:70px}
+.promo .snow,.promo-lights{display:none}
+.promo-tag{padding:4px 12px;font-size:.68rem;letter-spacing:2px;margin-bottom:10px}
+.promo-head{margin-bottom:26px}
+.promo-head h2{font-size:clamp(1.5rem,3.2vw,2.1rem)}
+.promo-head>p{font-size:.9rem;margin:10px auto 18px}
+.countdown{gap:8px}
+.countdown div{min-width:56px;padding:8px 6px;border-radius:12px}
+.countdown b{font-size:1.25rem}
+.countdown small{font-size:.62rem}
+.cd-label{font-size:.76rem;margin-top:8px}
+@media (max-width:640px){
+  .promo{padding:44px 16px 40px;margin-top:56px}
+  .countdown div{min-width:52px;padding:7px 4px}
+}
+
+/* ===== Judul hero: tinggi tetap ===== */
+.typed-box{display:block}
+
+/* ===== Statistik di HP: semua angka & tulisan tetap di dalam kotak ===== */
+.stats{overflow:hidden}
+.stat{min-width:0}
+@media (max-width:640px){
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stat{padding:24px 8px}
+  .stat h3{font-size:clamp(1.7rem,8vw,2.2rem);white-space:nowrap}
+  .stat h3.txt{font-size:clamp(1.15rem,5.6vw,1.4rem)}
+  .stat p{font-size:.78rem;line-height:1.35}
+}
