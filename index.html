@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YG STUDIO — Foto · Video · Live Stream · Desain · Website</title>
+  <meta name="description" content="YG STUDIO: jasa fotografi, videografi cinematic, live streaming, desain grafis, dan pembuatan website. Promo Natal & Tahun Baru tersedia.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700;800&family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div class="loader" id="loader">
+    <div class="loader-logo">YG<span>.</span></div>
+    <div class="loader-bar"><span></span></div>
+  </div>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="announce" id="announce">
+      <a href="#promo" class="ann-item ann-promo active promo-only">
+        <span class="promo-pill">🎄 PROMO</span>
+        <span class="ann-text">Promo <b>Natal &amp; Tahun Baru</b> sudah dibuka! Foto, video cinematic &amp; live dengan bonus spesial</span>
+        <i class="fa-solid fa-arrow-right"></i>
+      </a>
+      <a href="#paket" class="ann-item ann-web" data-tab="website">
+        <span class="new-pill">NEW</span>
+        <span class="ann-text">Kini YG STUDIO menerima <b>Jasa Pembuatan Website</b>: landing page, company profile, toko online</span>
+        <i class="fa-solid fa-arrow-right"></i>
+      </a>
+    </div>
+    <div class="nav" id="nav">
+      <a href="#home" class="logo">YG<span>STUDIO</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="active">Beranda</a>
+        <a href="#layanan">Layanan</a>
+        <a href="#promo" class="nav-promo promo-only">Promo <span class="dot-live"></span></a>
+        <a href="#galeri">Galeri</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#tim">Tim</a>
+        <a href="#paket">Paket</a>
+        <a href="#booking">Booking</a>
+      </nav>
+      <a href="#booking" class="btn btn-sm nav-cta">Booking</a>
+      <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+      <div class="grid-overlay"></div>
+      <div class="snow promo-only" data-flakes="26"></div>
+    </div>
+    <div class="hero-content">
+      <a href="#promo" class="hero-promo reveal promo-only"><span>🎄</span> Promo Natal &amp; Tahun Baru <b>Lihat penawaran</b> <i class="fa-solid fa-arrow-right"></i></a>
+      <p class="eyebrow reveal"><span class="rec"></span> Creative Production House</p>
+      <h1 class="reveal">Kami Abadikan<br><span class="typed" id="typed">Momen</span><span class="caret">|</span></h1>
+      <p class="hero-sub reveal">Foto, video cinematic, live streaming, desain, dan kini <b>pembuatan website</b> dalam satu studio. Dari lamaran adat sampai pesta pernikahan, dari pelepasan sekolah sampai event besar.</p>
+      <div class="hero-btns reveal">
+        <a href="#paket" class="btn">Lihat Paket <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="#booking" class="btn btn-ghost"><i class="fa-regular fa-calendar-check"></i> Booking Jadwal</a>
+      </div>
+      <div class="hero-trust reveal">
+        <div class="avatars"><span>A</span><span>R</span><span>D</span><span>+</span></div>
+        <p><b>★ 4.9</b> dari 350+ klien puas</p>
+      </div>
+    </div>
+    <div class="hero-visual reveal">
+      <div class="frame f1"><img data-foto="hero1" alt="Foto utama YG STUDIO"></div>
+      <div class="frame f2"><img data-foto="hero2" alt="Kamera YG STUDIO"></div>
+      <div class="live-badge"><span class="rec"></span> LIVE <small>1.2K viewers</small></div>
+      <div class="float-card"><i class="fa-solid fa-code"></i><div><small>Layanan baru</small><b>Website</b></div><span class="new-pill">NEW</span></div>
+    </div>
+    <a href="#tentang" class="scroll-down" aria-label="Scroll"><span></span></a>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee">
+    <div class="marquee-track">
+      <span>Wedding</span><i>✦</i><span>MBS</span><i>✦</i><span>Pesta Adat</span><i>✦</i><span>Prewedding</span><i>✦</i><span>Live Streaming</span><i>✦</i><span>Event Sekolah</span><i>✦</i><span>Branding</span><i>✦</i><span>Website</span><i>✦</i>
+      <span>Wedding</span><i>✦</i><span>MBS</span><i>✦</i><span>Pesta Adat</span><i>✦</i><span>Prewedding</span><i>✦</i><span>Live Streaming</span><i>✦</i><span>Event Sekolah</span><i>✦</i><span>Branding</span><i>✦</i><span>Website</span><i>✦</i>
+    </div>
+  </div>
+
+  <!-- TENTANG -->
+  <section class="section about" id="tentang">
+    <div class="about-img reveal">
+      <img data-foto="tentang" alt="Tim YG STUDIO saat produksi">
+      <div class="about-badge"><b>6+</b><span>Tahun<br>Berkarya</span></div>
+    </div>
+    <div class="about-text">
+      <p class="eyebrow reveal">Tentang Kami</p>
+      <h2 class="reveal">Studio kreatif yang <em>peduli</em> pada setiap detail</h2>
+      <p class="reveal">YG STUDIO adalah rumah produksi kreatif yang menangani fotografi, videografi cinematic, live streaming, desain grafis, dan pembuatan website. Kami memahami rangkaian acara adat, dari MBS, akad, sampai pesta adat, sehingga tidak ada momen penting yang terlewat.</p>
+      <div class="values">
+        <div class="value reveal"><i class="fa-solid fa-infinity"></i><div><b>Foto Sepuasnya</b><small>Jepret tanpa batas, kamu tinggal pilih yang terbaik</small></div></div>
+        <div class="value reveal"><i class="fa-solid fa-users"></i><div><b>Paham Acara Adat</b><small>Tim terbiasa dengan rangkaian MBS, akad & adat</small></div></div>
+        <div class="value reveal"><i class="fa-solid fa-bolt"></i><div><b>Hasil Tepat Waktu</b><small>Jadwal pengerjaan jelas sejak awal</small></div></div>
+        <div class="value reveal"><i class="fa-solid fa-comments"></i><div><b>Konsultasi Gratis</b><small>Diskusi konsep tanpa biaya via WhatsApp</small></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LAYANAN -->
+  <section class="section soft" id="layanan">
+    <div class="section-head reveal">
+      <p class="eyebrow">Layanan Kami</p>
+      <h2>Satu Studio, <span class="grad">Banyak Keahlian</span></h2>
+      <p class="lead">Klik kartu untuk melihat pilihan paket di tiap layanan.</p>
+    </div>
+    <div class="services">
+      <article class="service-card reveal tilt" data-tab="foto">
+        <div class="s-num">01</div>
+        <div class="s-icon"><i class="fa-solid fa-camera"></i></div>
+        <h3>Fotografi</h3>
+        <p>Prewedding, MBS, akad & adat, portrait, produk, sampai event sekolah dan event besar.</p>
+        <span class="s-link">Lihat paket <i class="fa-solid fa-arrow-right"></i></span>
+      </article>
+      <article class="service-card reveal tilt" data-tab="video">
+        <div class="s-num">02</div>
+        <div class="s-icon"><i class="fa-solid fa-video"></i></div>
+        <h3>Video Cinematic</h3>
+        <p>Film cinematic MBS, wedding & adat, aftermovie event, company profile, dan Reels.</p>
+        <span class="s-link">Lihat paket <i class="fa-solid fa-arrow-right"></i></span>
+      </article>
+      <article class="service-card reveal tilt" data-tab="live">
+        <div class="s-num">03</div>
+        <div class="s-icon"><i class="fa-solid fa-tower-broadcast"></i></div>
+        <h3>Live Streaming</h3>
+        <p>Pilihan 1, 2, atau 3 kamera ke YouTube, Facebook, Instagram, dan Zoom.</p>
+        <span class="s-link">Lihat paket <i class="fa-solid fa-arrow-right"></i></span>
+      </article>
+      <article class="service-card reveal tilt" data-tab="allin">
+        <span class="hemat-corner">HEMAT</span>
+        <div class="s-num">04</div>
+        <div class="s-icon"><i class="fa-solid fa-layer-group"></i></div>
+        <h3>All In</h3>
+        <p>Foto + video + live dalam satu paket untuk pernikahan, pelepasan sekolah & event.</p>
+        <span class="s-link">Lihat paket <i class="fa-solid fa-arrow-right"></i></span>
+      </article>
+      <article class="service-card reveal tilt" data-tab="desain">
+        <div class="s-num">05</div>
+        <div class="s-icon"><i class="fa-solid fa-pen-nib"></i></div>
+        <h3>Desain Grafis</h3>
+        <p>Logo, identitas brand, undangan digital, dan konten media sosial.</p>
+        <span class="s-link">Lihat paket <i class="fa-solid fa-arrow-right"></i></span>
+      </article>
+      <article class="service-card is-new reveal tilt" data-tab="website">
+        <span class="new-corner">NEW</span>
+        <div class="s-num">06</div>
+        <div class="s-icon"><i class="fa-solid fa-code"></i></div>
+        <h3>Pembuatan Website</h3>
+        <p>Landing page, company profile, toko online, dan website undangan.</p>
+        <span class="s-link">Lihat paket <i class="fa-solid fa-arrow-right"></i></span>
+      </article>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats">
+    <div class="stat reveal"><h3><span class="counter" data-target="500">0</span>+</h3><p>Project Selesai</p></div>
+    <div class="stat reveal"><h3><span class="counter" data-target="350">0</span>+</h3><p>Klien Puas</p></div>
+    <div class="stat reveal"><h3>Photo<span class="amp">&amp;</span>Video</h3><p>Photography &amp; Videography</p></div>
+    <div class="stat reveal"><h3><span class="counter" data-target="6">0</span>th</h3><p>Pengalaman</p></div>
+  </section>
+
+  <!-- PROMO NATAL & TAHUN BARU -->
+  <section class="promo promo-only" id="promo">
+    <div class="snow" data-flakes="45"></div>
+    <div class="promo-lights"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+    <div class="promo-inner">
+      <div class="promo-head reveal">
+        <span class="promo-tag">🎄 PROMO TERBATAS 🎆</span>
+        <h2>Promo <span>Natal</span> &amp; <span>Tahun Baru</span></h2>
+        <p>Rayakan momen Natal dan pergantian tahun bersama keluarga, gereja, dan komunitas. Paket spesial dengan bonus eksklusif, hanya di musim ini.</p>
+        <div class="countdown" id="countdown">
+          <div><b id="cdD">00</b><small>Hari</small></div>
+          <div><b id="cdH">00</b><small>Jam</small></div>
+          <div><b id="cdM">00</b><small>Menit</small></div>
+          <div><b id="cdS">00</b><small>Detik</small></div>
+        </div>
+        <p class="cd-label" id="cdLabel">Promo berakhir dalam</p>
+      </div>
+      <div class="pk-slider promo-slider reveal" data-slider="promo">
+        <button class="pk-arrow prev" aria-label="Sebelumnya"><i class="fa-solid fa-chevron-left"></i></button>
+        <div class="pk-track" id="promoTrack"></div>
+        <button class="pk-arrow next" aria-label="Berikutnya"><i class="fa-solid fa-chevron-right"></i></button>
+      </div>
+      <div class="pk-dots light" id="promoDots"></div>
+    </div>
+  </section>
+
+  <!-- GALERI -->
+  <section class="section" id="galeri">
+    <div class="section-head reveal">
+      <p class="eyebrow">Galeri</p>
+      <h2>Potret yang <span class="grad">Bercerita</span></h2>
+      <p class="lead">Album foto pilihan dari berbagai sesi. Pilih kategori, klik foto untuk melihat ukuran penuh.</p>
+    </div>
+    <div class="filters reveal" id="galFilters"></div>
+    <div class="bento" id="bento"></div>
+    <div class="center reveal">
+      <button class="btn btn-ghost" id="galMore"><i class="fa-solid fa-images"></i> Tampilkan lebih banyak</button>
+      <a href="#" class="btn btn-ghost ig-link"><i class="fa-brands fa-instagram"></i> Lebih banyak di Instagram</a>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section class="section soft" id="portfolio">
+    <div class="section-head reveal">
+      <p class="eyebrow">Portfolio</p>
+      <h2>Project <span class="grad">Terbaru Kami</span></h2>
+    </div>
+    <div class="filters reveal" id="pfFilters"></div>
+    <div class="projects" id="projects"></div>
+    <div class="center"><button class="btn btn-ghost" id="pfMore"><i class="fa-solid fa-plus"></i> Lihat project lainnya <span id="pfLeft"></span></button></div>
+  </section>
+
+  <!-- TIM -->
+  <section class="section" id="tim">
+    <div class="section-head reveal">
+      <p class="eyebrow">Our Team</p>
+      <h2>Orang-orang di Balik <span class="grad">Setiap Karya</span></h2>
+      <p class="lead">Kenalan dengan tim YG STUDIO. Klik Instagram mereka untuk melihat karya personalnya.</p>
+    </div>
+    <div class="team" id="team"></div>
+  </section>
+
+  <!-- PROSES -->
+  <section class="section soft">
+    <div class="section-head reveal">
+      <p class="eyebrow">Cara Kerja</p>
+      <h2>Dari Ide ke <span class="grad">Hasil Akhir</span></h2>
+    </div>
+    <div class="process">
+      <div class="step reveal"><span>01</span><h4>Pilih Paket</h4><p>Bandingkan paket, lalu klik "Booking Paket Ini".</p></div>
+      <div class="step reveal"><span>02</span><h4>Kirim Booking</h4><p>Isi form singkat, pesan rapi langsung masuk ke WhatsApp kami.</p></div>
+      <div class="step reveal"><span>03</span><h4>Produksi</h4><p>Tim turun dengan peralatan lengkap di hari H.</p></div>
+      <div class="step reveal"><span>04</span><h4>Editing & Kirim</h4><p>Hasil diedit rapi lalu dikirim lewat Google Drive.</p></div>
+    </div>
+  </section>
+
+  <!-- PAKET -->
+  <section class="section" id="paket">
+    <div class="section-head reveal">
+      <p class="eyebrow">Pilihan Paket</p>
+      <h2>Temukan Paket yang <span class="grad">Pas Untukmu</span></h2>
+      <p class="lead">Pilih layanan, lalu geser untuk membandingkan. Semua paket foto: <b>jepret sepuasnya</b>, kamu tinggal pilih foto terbaik untuk diedit.</p>
+    </div>
+    <div class="pk-tabs reveal" id="pkTabs">
+      <button class="pk-tab active" data-tab="foto"><i class="fa-solid fa-camera"></i> Foto</button>
+      <button class="pk-tab" data-tab="video"><i class="fa-solid fa-video"></i> Video</button>
+      <button class="pk-tab" data-tab="live"><i class="fa-solid fa-tower-broadcast"></i> Live</button>
+      <button class="pk-tab" data-tab="allin"><i class="fa-solid fa-layer-group"></i> All In <span class="hemat-pill">HEMAT</span></button>
+      <button class="pk-tab" data-tab="desain"><i class="fa-solid fa-pen-nib"></i> Desain</button>
+      <button class="pk-tab" data-tab="website"><i class="fa-solid fa-code"></i> Website <span class="new-pill sm">NEW</span></button>
+    </div>
+    <p class="pk-intro reveal" id="pkIntro"></p>
+    <div class="pk-slider reveal" data-slider="paket">
+      <button class="pk-arrow prev" aria-label="Sebelumnya"><i class="fa-solid fa-chevron-left"></i></button>
+      <div class="pk-track" id="pkTrack"></div>
+      <button class="pk-arrow next" aria-label="Berikutnya"><i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+    <div class="pk-dots" id="pkDots"></div>
+    <p class="pk-note reveal"><i class="fa-solid fa-circle-info"></i> Biaya menyesuaikan kebutuhan & lokasi acara. Klik <b>Booking Paket Ini</b> untuk cek jadwal dan penawaran.</p>
+  </section>
+
+  <!-- SOSIAL MEDIA -->
+  <section class="section soft" id="sosial">
+    <div class="section-head reveal">
+      <p class="eyebrow">Ikuti Kami</p>
+      <h2>Lihat Karya Terbaru di <span class="grad">Sosial Media</span></h2>
+    </div>
+    <div class="social-grid">
+      <div class="ig-card reveal">
+        <div class="ig-head">
+          <a href="#" class="ig-avatar ig-link" aria-label="Instagram YG STUDIO"><span class="pp"><span class="pp-mono"><b>YG</b><i>STUDIO</i></span><img class="pp-img" data-foto="logo" alt="Logo YG STUDIO"></span></a>
+          <div class="ig-info">
+            <a href="#" class="ig-user ig-link" id="igUser">yg_stud1o</a>
+            <div class="ig-stats" id="igStats">
+              <span><b id="igPosts"></b> postingan</span>
+              <span><b id="igFollowers"></b> pengikut</span>
+            </div>
+            <p class="ig-bio">📸 Photo · 🎬 Cinematic · 🔴 Live · 🎨 Design · 💻 Website</p>
+          </div>
+          <a href="#" class="btn btn-sm ig-link ig-follow"><i class="fa-brands fa-instagram"></i> Follow</a>
+        </div>
+        <div class="ig-grid" id="igGrid"></div>
+      </div>
+      <div class="side-social">
+        <div class="fb-card reveal">
+          <div class="fb-cover"><img data-foto="fbCover" alt="Cover Facebook YG STUDIO"></div>
+          <div class="fb-body">
+            <a href="#" class="fb-avatar fb-link" aria-label="Facebook YG STUDIO"><span class="pp"><span class="pp-mono"><b>YG</b><i>STUDIO</i></span><img class="pp-img" data-foto="logo" alt="Logo YG STUDIO"></span></a>
+            <div>
+              <a href="#" class="fb-name fb-link" id="fbName">YG Studio</a>
+              <small id="fbHandle"></small>
+            </div>
+          </div>
+          <p class="fb-desc">Update acara, album lengkap, dan siaran live kami juga ada di Facebook.</p>
+          <div class="fb-btns">
+            <a href="#" class="btn btn-sm fb-link fb-btn"><i class="fa-brands fa-facebook-f"></i> Kunjungi Facebook</a>
+            <a href="#" class="btn btn-sm btn-ghost fbm-link"><i class="fa-brands fa-facebook-messenger"></i> Kirim Pesan</a>
+          </div>
+        </div>
+        <div class="yt-card reveal">
+          <div class="yt-icon"><i class="fa-brands fa-youtube"></i></div>
+          <div><b>YGSTUD1O</b><small>Video cinematic & rekaman live lengkap</small></div>
+          <a href="#" class="btn btn-sm yt-link yt-btn">Subscribe</a>
+        </div>
+        <div class="mini-socials reveal">
+          <a href="#" class="mini wa-link"><i class="fa-brands fa-whatsapp"></i><span>WhatsApp</span></a>
+          <a href="#" class="mini ig-link"><i class="fa-brands fa-instagram"></i><span>Instagram</span></a>
+          <a href="#" class="mini tt-link"><i class="fa-brands fa-tiktok"></i><span>TikTok</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONI -->
+  <section class="section" id="testimoni">
+    <div class="section-head reveal">
+      <p class="eyebrow">Testimoni</p>
+      <h2>Kata <span class="grad">Klien Kami</span></h2>
+    </div>
+    <div class="testi-wrap reveal">
+      <i class="fa-solid fa-quote-left testi-q"></i>
+      <div class="testi-track" id="testiTrack"></div>
+      <div class="testi-dots" id="testiDots"></div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section soft faq-sec" id="faq">
+    <div class="faq-left reveal">
+      <p class="eyebrow">FAQ</p>
+      <h2>Pertanyaan yang <span class="grad">Sering Ditanyakan</span></h2>
+      <p class="lead left">Belum menemukan jawabannya? Tanya langsung, kami balas cepat.</p>
+      <a href="#" class="btn wa-link"><i class="fa-brands fa-whatsapp"></i> Tanya via WhatsApp</a>
+    </div>
+    <div class="faq" id="faqList">
+      <div class="faq-item reveal"><button class="faq-q">Apa maksud "foto sepuasnya"?<i class="fa-solid fa-plus"></i></button><div class="faq-a"><p>Selama sesi berlangsung fotografer memotret tanpa batas jumlah. Setelah itu kamu memilih foto favorit sesuai jumlah foto edit di paket, dan semua file asli tetap kamu terima.</p></div></div>
+      <div class="faq-item reveal"><button class="faq-q">Apa itu paket Big Deal?<i class="fa-solid fa-plus"></i></button><div class="faq-a"><p>Big Deal menggabungkan seluruh rangkaian acara (prewedding, MBS, akad, dan adat) dalam satu paket, dengan keuntungan dan bonus yang jauh lebih besar dibanding memesan satu per satu.</p></div></div>
+      <div class="faq-item reveal"><button class="faq-q">Sampai kapan Promo Natal & Tahun Baru berlaku?<i class="fa-solid fa-plus"></i></button><div class="faq-a"><p>Promo berlaku sampai hitungan mundur di bagian promo selesai, atau selama jadwal masih tersedia. Segera booking karena tanggal di bulan Desember cepat penuh.</p></div></div>
+      <div class="faq-item reveal"><button class="faq-q">Berapa lama hasil foto dan video selesai?<i class="fa-solid fa-plus"></i></button><div class="faq-a"><p>Foto edit biasanya 3–7 hari kerja, video cinematic 7–21 hari kerja tergantung paket. Waktu pastinya kami sampaikan saat konsultasi.</p></div></div>
+      <div class="faq-item reveal"><button class="faq-q">Apakah bisa melayani di luar kota?<i class="fa-solid fa-plus"></i></button><div class="faq-a"><p>Bisa. Untuk acara di luar kota ada tambahan biaya transport dan akomodasi tim yang kami jelaskan di awal.</p></div></div>
+      <div class="faq-item reveal"><button class="faq-q">Bagaimana cara booking dan pembayarannya?<i class="fa-solid fa-plus"></i></button><div class="faq-a"><p>Isi form booking di bawah. Setelah jadwal dan paket disepakati via WhatsApp, bayar DP untuk mengunci tanggal. Pelunasan dilakukan sebelum hasil dikirim.</p></div></div>
+    </div>
+  </section>
+
+  <!-- BOOKING -->
+  <section class="section booking" id="booking">
+    <div class="contact-info reveal">
+      <p class="eyebrow">Booking</p>
+      <h2>Amankan <span class="grad">Tanggalmu</span></h2>
+      <p>Isi form singkat ini. Pesanmu otomatis tersusun rapi dan langsung terkirim ke WhatsApp YG STUDIO.</p>
+      <div class="book-steps">
+        <div><span>1</span> Isi data & rencana acara</div>
+        <div><span>2</span> Pilih layanan & paket</div>
+        <div><span>3</span> Klik kirim, WhatsApp terbuka otomatis</div>
+      </div>
+      <a href="#" class="c-item wa-link"><i class="fa-brands fa-whatsapp"></i><div><small>WhatsApp</small><b id="waText"></b></div></a>
+      <a href="#" class="c-item ig-link"><i class="fa-brands fa-instagram"></i><div><small>Instagram</small><b id="igText"></b></div></a>
+      <a href="#" class="c-item fb-link"><i class="fa-brands fa-facebook-f"></i><div><small>Facebook</small><b id="fbText"></b></div></a>
+      <div class="c-item"><i class="fa-solid fa-location-dot"></i><div><small>Lokasi</small><b id="alamatText"></b></div></div>
+    </div>
+
+    <form class="contact-form reveal" id="bookForm" novalidate>
+      <div class="form-title"><i class="fa-regular fa-calendar-check"></i><div><b>Form Booking</b><small>Wajib diisi bertanda *</small></div></div>
+      <div class="row2">
+        <div class="field"><input type="text" id="fNama" required placeholder=" "><label>Nama Lengkap *</label></div>
+        <div class="field"><input type="tel" id="fHp" placeholder=" " inputmode="tel"><label>No. WhatsApp</label></div>
+      </div>
+      <div class="field">
+        <select id="fAcara" required>
+          <option value="" disabled selected hidden></option>
+          <option>Pernikahan (Akad &amp; Adat)</option><option>MBS / Lamaran Adat</option><option>Prewedding</option>
+          <option>Ibadah / Perayaan Natal</option><option>Pelepasan / Wisuda Sekolah</option><option>Event Sekolah</option>
+          <option>Event Besar / Konser / Seminar</option><option>Ulang Tahun / Syukuran</option><option>Foto Portrait / Keluarga</option>
+          <option>Foto Produk / UMKM</option><option>Branding / Desain</option><option>Pembuatan Website</option><option>Lainnya</option>
+        </select>
+        <label>Rencana Acara *</label>
+      </div>
+      <div class="row2">
+        <div class="field"><input type="date" id="fTanggal" placeholder=" "><label class="up">Tanggal Acara</label></div>
+        <div class="field"><input type="text" id="fLokasi" placeholder=" "><label>Lokasi Acara</label></div>
+      </div>
+      <div class="field">
+        <select id="fKategori" required><option value="" disabled selected hidden></option></select>
+        <label>Layanan *</label>
+      </div>
+      <div class="field">
+        <select id="fPaket" required disabled><option value="" disabled selected hidden></option></select>
+        <label>Pilihan Paket *</label>
+      </div>
+      <div class="picked" id="picked"></div>
+      <div class="field"><textarea id="fPesan" rows="3" placeholder=" "></textarea><label>Kebutuhan / catatan tambahan</label></div>
+      <p class="form-err" id="formErr"></p>
+      <button type="submit" class="btn btn-full"><i class="fa-brands fa-whatsapp"></i> Kirim Booking via WhatsApp</button>
+      <p class="form-hint"><i class="fa-solid fa-lock"></i> Data hanya dikirim ke WhatsApp YG STUDIO.</p>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="f-grid">
+      <div class="f-col f-brand">
+        <a href="#home" class="logo">YG<span>STUDIO</span></a>
+        <p>Creative production house untuk foto, video cinematic, live streaming, desain, dan website.</p>
+        <div class="f-social">
+          <a href="#" class="ig-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="fb-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="wa-link" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="#" class="yt-link" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#" class="tt-link" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+      </div>
+      <div class="f-col">
+        <h5>Layanan</h5>
+        <a href="#paket" data-tab="foto">Fotografi</a>
+        <a href="#paket" data-tab="video">Video Cinematic</a>
+        <a href="#paket" data-tab="live">Live Streaming</a>
+        <a href="#paket" data-tab="allin">Paket All In</a>
+        <a href="#paket" data-tab="desain">Desain Grafis</a>
+        <a href="#paket" data-tab="website">Pembuatan Website <span class="new-pill sm">NEW</span></a>
+      </div>
+      <div class="f-col">
+        <h5>Jelajahi</h5>
+        <a href="#promo" class="promo-only">Promo Natal 🎄</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#tim">Tim Kami</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <div class="f-col">
+        <h5>Hubungi</h5>
+        <a href="#" class="wa-link" id="fWa">WhatsApp</a>
+        <a href="#" class="ig-link">Instagram</a>
+        <a href="#" class="fb-link">Facebook</a>
+        <a href="#" class="yt-link">YouTube</a>
+        <span id="fAlamat"></span>
+      </div>
+    </div>
+    <p class="copy">© <span id="year"></span> YG STUDIO. All rights reserved.<button type="button" class="lock-btn" id="studioOpen" aria-label="Area tim"><i class="fa-solid fa-lock"></i><span class="lock-txt">Area tim</span></button></p>
+  </footer>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast">
+    <button class="toast-close" id="toastClose" aria-label="Tutup">&times;</button>
+    <span class="toast-badge" id="toastBadge"></span>
+    <div class="toast-body">
+      <b id="toastTitle"></b>
+      <small id="toastText"></small>
+      <a href="#" class="toast-link" id="toastLink">Lihat <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+  </div>
+
+  <!-- FLOATING -->
+  <a href="#" class="wa-float wa-link" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i><span>Butuh bantuan?</span></a>
+  <button class="to-top" id="toTop" aria-label="Ke atas"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox">
+    <button class="lb-close" id="lbClose" aria-label="Tutup">&times;</button>
+    <button class="lb-nav lb-prev" id="lbPrev" aria-label="Sebelumnya"><i class="fa-solid fa-chevron-left"></i></button>
+    <div class="lb-content" id="lbContent"></div>
+    <button class="lb-nav lb-next" id="lbNext" aria-label="Berikutnya"><i class="fa-solid fa-chevron-right"></i></button>
+    <div class="lb-caption"><span id="lbCaption"></span><a href="#" id="lbLink" class="btn btn-sm" target="_blank" rel="noopener"><i class="fa-brands fa-youtube"></i> Tonton di YouTube</a></div>
+  </div>
+
+  <!-- ====== RUANG STUDIO (area privat tim, dibuka dari ikon gembok di footer) ====== -->
+  <div class="studio" id="studio" hidden role="dialog" aria-modal="true" aria-label="Ruang Studio">
+    <button class="studio-x" id="studioClose" aria-label="Tutup">&times;</button>
+
+    <div class="studio-box" id="studioGate">
+      <div class="studio-ico"><i class="fa-solid fa-lock"></i></div>
+      <h3>Ruang Studio</h3>
+      <p>Khusus tim YG STUDIO. Masukkan kata sandi untuk membuka checklist alat.</p>
+      <form id="gateForm" novalidate>
+        <div class="field"><input type="password" id="gatePw" placeholder=" " autocomplete="current-password"><label>Kata sandi</label></div>
+        <p class="form-err" id="gateErr"></p>
+        <button type="submit" class="btn btn-full">Masuk</button>
+      </form>
+      <button type="button" class="studio-link" id="gateNew">Ganti kata sandi</button>
+      <div class="studio-new" id="newBox" hidden>
+        <p>Ketik kata sandi baru (minimal 8 karakter), lalu salin baris hasilnya ke <b>script.js</b>, menggantikan baris <b>hash:</b> di bagian ADMIN.</p>
+        <div class="field"><input type="text" id="newPw" placeholder=" " autocomplete="off"><label>Kata sandi baru</label></div>
+        <button type="button" class="btn btn-sm btn-ghost" id="newMake">Buat baris hash</button>
+        <textarea id="newOut" rows="3" readonly></textarea>
+      </div>
+    </div>
+
+    <div class="studio-app" id="studioApp" hidden>
+      <div class="st-top">
+        <h3>Checklist Alat</h3>
+        <button type="button" class="btn btn-sm btn-ghost" id="stLock"><i class="fa-solid fa-lock"></i> Kunci</button>
+      </div>
+      <div class="st-seg" id="stSeg">
+        <button type="button" data-p="out">Berangkat</button>
+        <button type="button" data-p="back">Pulang</button>
+      </div>
+      <div class="st-info">
+        <div class="field"><input type="text" id="stAcara" placeholder=" " autocomplete="off"><label>Acara / lokasi</label></div>
+        <div class="field"><input type="date" id="stTgl" placeholder=" "><label class="up">Tanggal</label></div>
+        <div class="field"><input type="text" id="stPetugas" placeholder=" " autocomplete="off"><label>Petugas</label></div>
+      </div>
+      <div class="st-sum" id="stSum" aria-live="polite"></div>
+      <div class="st-table" role="table" aria-label="Daftar alat">
+        <div class="st-head" role="row"><span>Cek</span><span>Alat</span><span>Jumlah</span><span>Kondisi</span><span>Keterangan</span><span></span></div>
+        <div id="stRows"></div>
+      </div>
+      <div class="st-tools">
+        <button type="button" class="btn btn-sm" id="stAddRow"><i class="fa-solid fa-plus"></i> Tambah alat</button>
+        <button type="button" class="btn btn-sm btn-ghost" id="stCopy" hidden>Salin dari Berangkat</button>
+        <button type="button" class="btn btn-sm btn-ghost" id="stReset">Mulai acara baru</button>
+      </div>
+      <div class="st-send">
+        <h4><i class="fa-brands fa-whatsapp"></i> Kirim ke WhatsApp</h4>
+        <div class="field"><input type="tel" id="stNomor" placeholder=" " inputmode="tel" autocomplete="off"><label>Nomor WhatsApp tujuan (mis. 0812xxxxxxx)</label></div>
+        <p class="form-err" id="stErr"></p>
+        <button type="button" class="btn btn-full" id="stSend"><i class="fa-brands fa-whatsapp"></i> <span id="stSendTxt">Kirim daftar Berangkat</span></button>
+        <p class="st-note">Daftar dikirim per baris: nomor. alat ||| J (jumlah) ||| K (kondisi) ||| Ket (keterangan). Kosongkan nomor kalau ingin memilih kontak sendiri di WhatsApp. Data tersimpan di perangkat ini saja.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ====================================================================
+       PENGATURAN FOTO — SEMUA FOTO WEBSITE DIATUR DI SINI (paling bawah)
+       ====================================================================
+       CARA PAKAI
+       1) Simpan semua foto kamu di dalam folder website ini, di folder "img"
+          (folder yang sama dengan index.html). Mau pakai nama folder lain?
+          ubah FOLDER_FOTO di bawah, mis. "foto/".
+       2) Ganti tulisan di dalam tanda kutip dengan NAMA FILE foto kamu,
+          mis. "pernikahan-sari.jpg". Huruf besar/kecil harus sama persis.
+       3) Foto yang belum ada filenya akan tampil kotak krem polos
+          (tidak ada foto dari internet).
+       4) Mau foto di subfolder? tulis path-nya, mis. "pernikahan/sari-01.jpg".
+          Mau foto di luar folder img? tulis path lengkap, mis. "foto-saya/a.jpg".
+       5) Galeri, Portfolio, dan Paket sekarang tampil "Segera hadir" (diatur di script.js: SOON).
+          Foto-fotonya tetap diisi di blok ini; begitu SOON diubah ke false, langsung tampil.
+          Foto kartu Promo Natal ada di bagian 4 (promo) dan sudah tampil sekarang.
+       ==================================================================== -->
+  <script>
+  /* ---------- 0. FOLDER FOTO ---------- */
+  window.FOLDER_FOTO = "img/";
+
+  /* ---------- 1. FOTO UTAMA ---------- */
+  window.FOTO_UTAMA = {
+    logo:    "logo-yg.jpg",   // foto profil (PP) Instagram & Facebook
+    hero1:   "hero-1..jpeg",    // foto besar di halaman depan
+    hero2:   "hero-2..jpeg",    // foto kecil di halaman depan
+    tentang: "tentang.jpeg",   // foto di bagian "Tentang Kami"
+    fbCover: "a film by.png"               // sampul Facebook, mis. "cover-fb.jpg" (kosong = sampul polos)
+  };
+
+  /* ---------- 2. FOTO GALERI ----------
+     img = nama file | cap = judul foto | cat = kategori (jadi tombol filter)
+     size = ukuran kotak: "" (kecil) | "tall" (tinggi) | "wide" (lebar) | "big" (besar)
+     Mau tambah foto? salin satu baris lalu ganti isinya. Mau hapus? hapus barisnya. */
+  window.FOTO_GALERI = [
+    { img:"25.png",  cap:"Potret 1", cat:"Potret", size:"big" },
+    { img:"54.png",  cap:"Potret 2", cat:"Potret", size:"tall" },
+    { img:"106.png", cap:"Potret 3", cat:"Potret", size:"" },
+    { img:"147.png", cap:"Potret 4", cat:"Potret", size:"" },
+    { img:"216.png", cap:"Potret 5", cat:"Potret", size:"wide" },
+    { img:"279.png", cap:"Potret 6", cat:"Potret", size:"wide" }
+  ];
+
+  /* ---------- 3. FOTO PORTFOLIO ----------
+     Urutannya sama dengan daftar di script.js (bagian 5); judul ada di komentar kanan.
+     Tinggal ganti nama file-nya sesuai foto kamu. */
+  window.FOTO_PORTFOLIO = {
+    // Hanya project yang fotonya sudah diisi yang tampil di website.
+    // Urutan = urutan project di script.js (bagian 5). Tambah nama file lagi untuk menampilkan project berikutnya.
+    foto: [
+      "project1.jpg",   // Wedding Akad & Adat
+      "project2.JPG",   // MBS Keluarga Besar (huruf besar .JPG, harus sama persis dengan nama file)
+      "project3.jpg"    // Prewedding Pegunungan
+    ],
+    video: [],    // contoh: "video-1.jpg", "video-2.jpg"
+    live: [],
+    desain: [],
+    website: []
+  };
+
+  /* ---------- 4. FOTO KARTU PAKET & PROMO ----------
+     Dikelompokkan per kategori. Sebelah kiri = nama paket (jangan diubah),
+     sebelah kanan = nama file foto kamu. */
+  window.FOTO_PAKET = {
+    // ---- PROMO NATAL
+    promo: {
+      "Foto Natal": "natal-1.jpg",
+      "Video Cinematic Natal": "natal-2.jpg",
+      "Live Natal 1 Kamera": "natal-3.jpg",
+      "Live Natal 2 Kamera": "natal-4.jpg",
+      "Live Natal 3 Kamera": "natal-5.jpeg",
+      "All In Natal: Foto + Video": "natal-6.jpg",
+      "All In Natal: Foto + Video + Live": "natal-7.jpg"
+    },
+    // ---- FOTO
+    foto: {
+      "Portrait Session 2 Jam": "foto-portrait.jpg",
+      "Portrait Tambahan +2 Jam": "foto-portrait2.jpg",
+      "Product Shoot": "foto-product.jpg",
+      "Prewedding": "foto-prewed.jpg",
+      "MBS (Lamaran Adat)": "foto-mbs.jpg",
+      "Wedding Akad & Adat": "foto-wedding.jpg",
+      "Big Deal Wedding Foto": "foto-bigdeal.jpg",
+      "Foto Event Sekolah": "foto-school.jpg",
+      "Foto Event Besar": "foto-event.jpg"
+    },
+    // ---- VIDEO
+    video: {
+      "Cinematic MBS": "video-mbs.jpg",
+      "Cinematic Prewedding": "video-prewed.jpg",
+      "Cinematic Wedding (Akad)": "video-akad.jpg",
+      "Cinematic Pesta Adat": "video-adat.jpg",
+      "Big Deal Cinematic": "video-bigdeal.jpg",
+      "Video Event Sekolah": "video-school.jpg",
+      "Video Event Besar": "video-event.jpg",
+      "Reels / TikTok": "video-reels.jpg",
+      "Company Profile": "video-compro.jpg"
+    },
+    // ---- LIVE STREAM
+    live: {
+      "Live 1 Kamera": "live-1.jpg",
+      "Live 2 Kamera": "live-2.jpg",
+      "Live 3 Kamera": "live-3.jpg",
+      "Big Deal Live 2 Hari": "live-big.jpg"
+    },
+    // ---- ALL IN
+    allin: {
+      "All In Wedding": "allin-wed.jpg",
+      "All In Wedding + Live": "allin-wedlive.jpg",
+      "All In Big Deal Wedding": "allin-big.jpg",
+      "All In Pelepasan Sekolah": "allin-school.jpg",
+      "All In Event Besar": "allin-event.jpg",
+      "Foto + Live Syukuran": "allin-syukur.jpg"
+    },
+    // ---- DESAIN
+    desain: {
+      "Social Media Kit": "desain-sosmed.jpg",
+      "Logo & Branding": "desain-logo.jpg",
+      "Undangan Digital": "desain-undangan.jpg",
+      "Desain Cetak": "desain-cetak.jpg"
+    },
+    // ---- WEBSITE
+    website: {
+      "Landing Page": "website-landing.jpg",
+      "Company Profile": "website-compro.jpg",
+      "Toko Online": "website-toko.jpg",
+      "Website Undangan": "website-undangan.jpg"
+    }
+  };
+
+  /* ---------- 5. FOTO TIM ----------
+     Kiri = nama anggota (sama dengan di script.js bagian 6), kanan = nama file foto. */
+  window.FOTO_TIM = {
+    "Yehezkiel Ginting": "hero-1..jpeg",
+    "Eskario Hasibuan": "WhatsApp Image 2026-11-27 at 08.43.14.jpeg",
+    "Threestian Girsang": "WhatsApp Image 2026-11-27 at 08.43.33.jpeg",
+    "Tamara Silalahi": "WhatsApp Image 2026-12-07 at 18.32.44 (2).jpeg"
+  };
+
+  /* ---------- 6. FOTO POSTINGAN INSTAGRAM (6 kotak) ----------
+     img = nama file | url = link postingan IG (boleh dikosongkan, nanti membuka profil) */
+  window.FOTO_IG = [
+    { img:"4.png", url:"" },
+    { img:"5.png", url:"" },
+    { img:"6.png", url:"" },
+    { img:"1.png", url:"" },
+    { img:"2.png", url:"" },
+    { img:"3.png", url:"" }
+  ];
+  </script>
+
+  <script src="script.js"></script>
+</body>
+</html>
