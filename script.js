@@ -24,7 +24,7 @@ const CONFIG = {
   facebookTampil: "YG STUDIO",
   youtube: "@YGSTUD1O",
   tiktok: "",                           // isi "@username" kalau punya TikTok (kosong = disembunyikan)
-  alamat: "Alamat studio kamu",
+  alamat: "Ruko Komplek Lahi Raja Munthe",
   pesanDefault: "Halo YG STUDIO, saya ingin bertanya tentang layanan kalian."
 };
 
@@ -514,6 +514,20 @@ function initCountdown(){
 /* ---- Typing ---- */
 const words = ["Momen", "Cerita", "Hari Bahagia", "Acaramu", "Natalmu", "Website-mu"];
 let wi = 0, ci = 0, del = false;
+/* tinggi judul dikunci sebesar kata terpanjang, jadi saat kata berganti (1 baris / 2 baris) isi di bawahnya tidak bergeser */
+function fixTypedHeight(){
+  const t = $("#typed"), box = t && t.parentElement; if (!box) return;
+  const keep = t.textContent;
+  box.style.minHeight = "";
+  let max = 0;
+  words.forEach(w => { t.textContent = w; max = Math.max(max, box.offsetHeight); });
+  t.textContent = keep;
+  box.style.minHeight = max + "px";
+}
+let fixTimer;
+window.addEventListener("resize", () => { clearTimeout(fixTimer); fixTimer = setTimeout(fixTypedHeight, 150); });
+window.addEventListener("load", fixTypedHeight);
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(fixTypedHeight);
 function type(){
   const el = $("#typed"), w = words[wi];
   el.textContent = w.slice(0, ci);
@@ -820,10 +834,18 @@ function showToast(t){
   if (t.tab) link.dataset.tab = t.tab; else delete link.dataset.tab;
   el.classList.add("show");
 }
+/* popup promo hanya muncul di beranda; saat halaman digulir ke bawah otomatis disembunyikan */
+const atHome = () => window.scrollY < window.innerHeight * 0.8;
+let toastWait = null;
 function nextToast(delay){
   const t = TOASTS.find(x => (!x.promo || PROMO.aktif) && ssGet(x.key) !== "1" && !(x.key === "ygToastWeb" && SOON.paket));
-  if (t) setTimeout(() => showToast(t), delay);
+  if (!t) return;
+  setTimeout(() => { if (atHome()) showToast(t); else toastWait = t; }, delay);
 }
+window.addEventListener("scroll", () => {
+  if (toastNow && !atHome()) { $("#toast").classList.remove("show"); toastWait = toastNow; toastNow = null; }
+  else if (toastWait && atHome()) { const t = toastWait; toastWait = null; showToast(t); }
+}, { passive:true });
 function hideToast(){
   $("#toast").classList.remove("show");
   if (toastNow){ ssSet(toastNow.key, "1"); toastNow = null; nextToast(20000); }
